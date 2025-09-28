@@ -1,0 +1,135 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    overflow: auto;
+    padding: 0 20px;
+}
+
+/* Header & Navigation - Desktop Styles */
+.main-header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+.main-nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* Ensure images are responsive by default */
+.hero-section img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 20px;
+}
+
+/* Content Columns - Desktop Styles */
+.content-section .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Adds space between columns */
+}
+
+.column {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    /* Each column takes up roughly a third of the container width */
+    flex: 1;
+}
+
+/* Footer */
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    background: #333;
+    color: #fff;
+    margin-top: 40px;
+}
+
+
+/* ----------------------------------- */
+/* MEDIA QUERY FOR MOBILE-FRIENDLY LAYOUT */
+/* ----------------------------------- */
+/* This block applies styles only when the viewport width is 768px or less. */
+
+@media (max-width: 768px) {
+
+    /* 1. Adjust Header and Stack Navigation Vertically */
+    .main-header .container {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        padding-top: 20px;
+    }
+
+    .main-nav li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    /* 2. Adjust Layout: Stack Columns Vertically */
+    .content-section .container {
+        flex-direction: column;
+    }
+
+    /* 3. Reduce Font Sizes for better readability on small screens */
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    /* 4. Fix potential overflow/scrolling issues by adjusting padding */
+    .hero-section, .column {
+        padding: 20px 15px;
+    }
+}
